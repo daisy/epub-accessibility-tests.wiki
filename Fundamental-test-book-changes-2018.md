@@ -22,7 +22,7 @@ https://github.com/daisy/epub-accessibility-tests/issues/6
  
  Existing: not available (New test)
 
-Recommendation:
+Recommended:
 
 
 ## Add some text with which to evaluate read aloud pauses 
