@@ -4,6 +4,7 @@ Please provide your recommendations for improving the text of the tests listed o
 https://github.com/daisy/epub-accessibility-tests/issues/25
 
 Existing:
+
 [REQUIRED]file-010
 The device can be started independently and essential accessibility for starting and exiting applications is available.
 
@@ -29,6 +30,7 @@ Recommended:
 https://github.com/daisy/epub-accessibility-tests/issues/5
 
 Existing:
+
 [REQUIRED]ReadAloud-510
 Text to Speech handles punctuations and document structure appropriately.
 When Read Aloud is activated, there should be slight pauses after headings, graphs, list items etc., rather than to read as if it is one continuous
@@ -46,6 +48,7 @@ Resolution: Add a cover image to manifest and add the same image with alt text t
 https://github.com/daisy/epub-accessibility-tests/issues/26
 
 Existing:
+
 [REQUIRED]file-210
 Open content: Open the test book in the Reading System.
 
@@ -67,6 +70,7 @@ Recommended:
 https://github.com/daisy/epub-accessibility-tests/issues/36
 
 Existing: 
+
 [REQUIRED]nav-210
 Navigate by reflowed page number.
 This Navigation Test section of the book has 10 page breaks coded into it. However, other sections of this book do not have any page numbering and will
