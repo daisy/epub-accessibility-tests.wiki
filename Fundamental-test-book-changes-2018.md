@@ -3,41 +3,76 @@ Please provide your recommendations for improving the text of the tests listed o
 ## Test of accessible login creation interface 
 https://github.com/daisy/epub-accessibility-tests/issues/25
 
- 
+Existing:
+[REQUIRED]file-010
+The device can be started independently and essential accessibility for starting and exiting applications is available.
+
+Recommended:
+If you are using a hardware device, it can be started independently and essential accessibility for starting and exiting applications is available.
+If you are using reading app that requires you to create an online account for getting started then the complete getting started process should be accessible.
+
 ## Mouse and keyboard and gestures may be selected 
 
 https://github.com/daisy/epub-accessibility-tests/issues/14
 
- 
-## Add a test criterion for documentation or getting started 
-https://github.com/daisy/epub-accessibility-tests/issues/10
-
+Resolution: Add an instruction to add a note if the tests failes with the selected input method but passes with some other input method. Regarding the result of the test, it will remain "not supported" in this case.
  
 ## Test for moving between chapters with a screen reader 
 https://github.com/daisy/epub-accessibility-tests/issues/6
-
  
+ Existing: not available (New test)
+
+Recommendation:
+
+
 ## Add some text with which to evaluate read aloud pauses 
 https://github.com/daisy/epub-accessibility-tests/issues/5
 
- 
-## More navigation features in 0300? 
-https://github.com/daisy/epub-accessibility-tests/issues/3
+Existing:
+[REQUIRED]ReadAloud-510
+Text to Speech handles punctuations and document structure appropriately.
+When Read Aloud is activated, there should be slight pauses after headings, graphs, list items etc., rather than to read as if it is one continuous
+section of text.
 
- 
+Recommended:
+
+
 ## Add a cover image to the test book(s) 
 https://github.com/daisy/epub-accessibility-tests/issues/8
- 
+
+Resolution: Add a cover image to manifest and add the same image with alt text to the first XHTML.
+
 ## Side loading:
 https://github.com/daisy/epub-accessibility-tests/issues/26
+
+Existing:
+[REQUIRED]file-210
+Open content: Open the test book in the Reading System.
+
+Recommended:
+Open content: Open a book in the reading system from bookshelf.
+If the text book is not available in the bookshelf, then open any other book that is available.
+Indicate Pass or Fail.
+
+If the reading system also supports side loading, then please provide notes about the accessibility of the side loading feature.
  
-##Add test: check if the visual interface follows the speech synthesis   
-https://github.com/daisy/epub-accessibility-tests/issues/34
- 
-## Add test: check if the UI TOC respects the content hierarchy   
+### Add test: check if the UI TOC respects the content hierarchy   
 https://github.com/daisy/epub-accessibility-tests/issues/35
  
+Existing: not available (new test)
+
+Recommended:
+
 ## Swap the order of page navigation tests   
 https://github.com/daisy/epub-accessibility-tests/issues/36
- 
+
+Existing: 
+[REQUIRED]nav-210
+Navigate by reflowed page number.
+This Navigation Test section of the book has 10 page breaks coded into it. However, other sections of this book do not have any page numbering and will
+flow into many pages depending upon the screen size, selected font, line spacing etc. Check if you can navigate to the different reflowed pages using any
+available command. 
+
+Recommended test for replacing it:
+
 
