@@ -16,7 +16,7 @@ If you are using reading app that requires you to create an online account for g
 
 https://github.com/daisy/epub-accessibility-tests/issues/14
 
-Resolution: Add an instruction to add a note if the tests failes with the selected input method but passes with some other input method. Regarding the result of the test, it will remain "not supported" in this case.
+Resolution: Add an instruction to add a note if the tests fails with the selected input method but passes with some other input method. Regarding the result of the test, it will remain "not supported" in this case.
  
 ## Test for moving between chapters with a screen reader 
 https://github.com/daisy/epub-accessibility-tests/issues/6
@@ -32,9 +32,8 @@ https://github.com/daisy/epub-accessibility-tests/issues/5
 Existing:
 
 [REQUIRED]ReadAloud-510
-Text to Speech handles punctuations and document structure appropriately.
-When Read Aloud is activated, there should be slight pauses after headings, graphs, list items etc., rather than to read as if it is one continuous
-section of text.
+Text to Speech handles punctuation and document structure appropriately.
+When Read Aloud is activated, there should be slight pauses after headings, graphs, list items etc., rather than to read as if it is one continuous section of text.
 
 Recommended: 
 New text may not be added. In the Navigation Tests chapter, on page 6 the test book has sample text consisting of headings, paragraphs, figures, footnote etc.  
@@ -75,9 +74,7 @@ Existing:
 
 [REQUIRED]nav-210
 Navigate by reflowed page number.
-This Navigation Test section of the book has 10 page breaks coded into it. However, other sections of this book do not have any page numbering and will
-flow into many pages depending upon the screen size, selected font, line spacing etc. Check if you can navigate to the different reflowed pages using any
-available command. 
+This Navigation Test section of the book has 10 page breaks coded into it. However, other sections of this book do not have any page numbering and will flow into many pages depending upon the screen size, selected font, line spacing etc. Check if you can navigate to the different reflowed pages using any available command. 
 
 Recommended test for replacing it:
 [REQUIRED]nav-210
