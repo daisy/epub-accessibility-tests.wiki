@@ -36,8 +36,10 @@ Text to Speech handles punctuations and document structure appropriately.
 When Read Aloud is activated, there should be slight pauses after headings, graphs, list items etc., rather than to read as if it is one continuous
 section of text.
 
-Recommended:
-
+Recommended: 
+New text may not be added. In the Navigation Tests chapter, on page 6 the test book has sample text consisting of headings, paragraphs, figures, footnote etc.  
+A link to this passage may be provided to test the pauses in the reading with TTS.  
+ 
 
 ## Add a cover image to the test book(s) 
 https://github.com/daisy/epub-accessibility-tests/issues/8
@@ -78,5 +80,8 @@ flow into many pages depending upon the screen size, selected font, line spacing
 available command. 
 
 Recommended test for replacing it:
+[REQUIRED]nav-210
+Navigate forward and backward through reflowed content: 
+Use any control or command to navigate forward and backwards in the book content. Note that some reading systems may be displaying text in a scrolling view and navigation by screen or page may not be available.  
 
-
+If you can move forwards and backwards in the book content by any means Using the selected Assistive Technology and Input method then this test passes.  
