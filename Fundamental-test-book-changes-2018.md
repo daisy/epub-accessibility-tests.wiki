@@ -82,3 +82,7 @@ Navigate forward and backward through reflowed content:
 Use any control or command to navigate forward and backwards in the book content. Note that some reading systems may be displaying text in a scrolling view and navigation by screen or page may not be available.  
 
 If you can move forwards and backwards in the book content by any means Using the selected Assistive Technology and Input method then this test passes.  
+
+## Test the possibility of copying pieces of text for quotation and researching purposes
+
+#37
