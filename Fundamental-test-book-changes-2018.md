@@ -27,9 +27,9 @@ https://github.com/daisy/epub-accessibility-tests/issues/6
 Recommended:
 
 [REQUIRED]nav-510   
-Check if you can move across chapters both back and forwards without having to use the Table of Contents.
+Check if you can move across chapters without having to use the Table of Contents.
 
-The last lines of current HTML page are:
+The last lines of current chapter are:
 
 "1. Access and navigate list of Notes.
 
@@ -39,7 +39,7 @@ The last lines of current HTML page are:
 
 Indicate Pass or Fail."
 
-If you are able to move to the next HTML page by giving a command or by continuous reading, you will be able to read the following lines on the next HTML page:
+If your reading system takes you to the next chapter, you will be able to read the following lines on the next HTML page:
 
 "Non-Visual Reading Tests
 
