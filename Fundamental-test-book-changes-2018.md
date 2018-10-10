@@ -95,6 +95,7 @@ Check if the table of Contents is accessible and its hierarchy is presented corr
 2. Check if the following structure of table of content is presented. It may be presented in tree view, list view or any other view, the main objective is to verify if all section names are accessible and the order and level of the sections is correct and accessible.
 
 [here we should copy the mark-up of table of contents from Nav doc]
+
 Indicate Pass or Fail.
 
 ## Swap the order of page navigation tests   
