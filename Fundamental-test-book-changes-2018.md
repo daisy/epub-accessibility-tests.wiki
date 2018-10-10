@@ -27,7 +27,7 @@ https://github.com/daisy/epub-accessibility-tests/issues/6
 Recommended:
 
 [REQUIRED]nav-510   
-Check if you can move to next Chapter or HTML file either by using a command or by continuous reading.
+Check if you can across chapters both back and forwards between chapters without having to use the Table of Contents.
 
 The last lines of current HTML page are:
 
@@ -43,8 +43,7 @@ If you are able to move to the next HTML page by giving a command or by continuo
 
 "Non-Visual Reading Tests
 
-The tests given below are for evaluating the reading experience with the chosen assistive technology tool such as the Screen Reader or Refreshable Braille
-Display. Do not perform the tests given in this chapter using the Read Aloud feature of the Reading System."
+The tests given below are for evaluating the reading experience with the chosen assistive technology tool such as the Screen Reader or Refreshable Braille Display. Do not perform the tests given in this chapter using the Read Aloud feature of the Reading System."
 
 Indicate Pass or Fail.
 
