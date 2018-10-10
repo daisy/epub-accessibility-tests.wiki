@@ -6,11 +6,11 @@ https://github.com/daisy/epub-accessibility-tests/issues/25
 Existing:
 
 [REQUIRED]file-010
-The device can be started independently and essential accessibility for starting and exiting applications is available.
+The device can be started independently and the essential accessibility for starting and exiting applications is available.
 
 Recommended:
 If you are using a hardware device, it can be started independently and essential accessibility for starting and exiting applications is available.
-If you are using reading app that requires you to create an online account for getting started then the complete getting started process should be accessible.
+If you are using a reading app that requires you to create an online account then the complete getting started process should be accessible.
 
 ## Mouse and keyboard and gestures may be selected 
 
