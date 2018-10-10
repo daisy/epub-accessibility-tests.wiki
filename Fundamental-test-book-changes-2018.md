@@ -85,4 +85,4 @@ If you can move forwards and backwards in the book content by any means Using th
 
 ## Test the possibility of copying pieces of text for quotation and researching purposes
 
-#37
+https://github.com/daisy/epub-accessibility-tests/issues/37
