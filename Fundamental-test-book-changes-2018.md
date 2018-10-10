@@ -27,7 +27,7 @@ https://github.com/daisy/epub-accessibility-tests/issues/6
 Recommended:
 
 [REQUIRED]nav-510   
-Check if you can across chapters both back and forwards between chapters without having to use the Table of Contents.
+Check if you can move across chapters both back and forwards without having to use the Table of Contents.
 
 The last lines of current HTML page are:
 
