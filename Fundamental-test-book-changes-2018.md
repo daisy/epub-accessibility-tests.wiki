@@ -57,9 +57,8 @@ Text to Speech handles punctuation and document structure appropriately.
 When Read Aloud is activated, there should be slight pauses after headings, graphs, list items etc., rather than to read as if it is one continuous section of text.
 
 Recommended: 
-New text may not be added. In the Navigation Tests chapter, on page 6 the test book has sample text consisting of headings, paragraphs, figures, footnote etc.  
-A link to this passage may be provided to test the pauses in the reading with TTS.  
- 
+We will add some text text within the text rather than send people elsewhere in the text book.
+[Richard to add a heading with no period after, then two short paragraphs." We will be interested to hear if the heading runs into the first sentence of the first paragraph. Also, can we tell when one paragraph changes into another.]
 
 ## Add a cover image to the test book(s) 
 https://github.com/daisy/epub-accessibility-tests/issues/8
@@ -76,7 +75,7 @@ Open content: Open the test book in the Reading System.
 
 Recommended:
 Open content: Open a book in the reading system from bookshelf.
-If the text book is not available in the bookshelf, then open any other book that is available.
+If the test book is not available in the bookshelf, then open any other book that is available.
 Indicate Pass or Fail.
 
 If the reading system also supports side loading, then please provide notes about the accessibility of the side loading feature.
@@ -91,9 +90,9 @@ Recommended:
 [REQUIRED]nav-005  
 Check if the table of Contents is accessible and its hierarchy is presented correctly by the reading system
 1. Access table of contents
-2. Check if the following structure of table of content is presented. It may be presented in tree view, list view or any other view, the main objective is to verify if all section names are accessible and the order and level of the sections is correct and accessible.
+2. Check if the following structure of table of content is presented. It may be presented in tree view, nested list view or any other view, the main objective is to verify if all section names are accessible and the order and level of the sections is correct and accessible.
 
-[here we should copy the mark-up of table of contents from Nav doc]
+[here we describe the expected table of contents in this book]
 
 Indicate Pass or Fail.
 
@@ -114,5 +113,4 @@ Use any control or command to navigate forward and backwards in the book content
 If you can move forwards and backwards in the book content by any means Using the selected Assistive Technology and Input method then this test passes.  
 
 ## Test the possibility of copying pieces of text for quotation and researching purposes
-
 https://github.com/daisy/epub-accessibility-tests/issues/37
