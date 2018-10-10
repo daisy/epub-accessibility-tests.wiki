@@ -114,3 +114,9 @@ If you can move forwards and backwards in the book content by any means Using th
 
 ## Test the possibility of copying pieces of text for quotation and researching purposes
 https://github.com/daisy/epub-accessibility-tests/issues/37
+
+The reading system provides a mechanism to copy pieces of text, to be used in quotations or facilitate searching. 
+Copy the text (399 characters) between the words "begin" and "end"
+Begin Consider the subtleness of the sea; how its most dreaded creatures glide under water, unapparent for the most part, and treacherously hidden beneath the loveliest tints of azure. Consider also the devilish brilliance and beauty of many of its most remorseless tribes, as the dainty embellished shape of many species of sharks. Consider, once more, the universal cannibalism of the sea; all whose creatures prey upon each other, carrying on eternal war since the world began. End
+
+If the text can be accurately selected, copied and pasted into another application, then mark the test as passed. Explain the mechanism in a note to assist other users.
