@@ -17,6 +17,7 @@ If you are using reading app that requires you to create an online account for g
 https://github.com/daisy/epub-accessibility-tests/issues/14
 
 Resolution: Add an instruction to add a note if the tests fails with the selected input method but passes with some other input method. Regarding the result of the test, it will remain "not supported" in this case.
+
  
 ## Test for moving between chapters with a screen reader 
 https://github.com/daisy/epub-accessibility-tests/issues/6
@@ -25,6 +26,27 @@ https://github.com/daisy/epub-accessibility-tests/issues/6
 
 Recommended:
 
+[REQUIRED]nav-510   
+Check if you can move to next Chapter or HTML file either by using a command or by continuous reading.
+
+The last lines of current HTML page are:
+
+"1. Access and navigate list of Notes.
+
+2. Close the list(s) and resume reading.
+
+3. Access the list of Notes again and select a Note and check if you can move to the position where the Note was placed.
+
+Indicate Pass or Fail."
+
+If you are able to move to the next HTML page by giving a command or by continuous reading, you will be able to read the following lines on the next HTML page:
+
+"Non-Visual Reading Tests
+
+The tests given below are for evaluating the reading experience with the chosen assistive technology tool such as the Screen Reader or Refreshable Braille
+Display. Do not perform the tests given in this chapter using the Read Aloud feature of the Reading System."
+
+Indicate Pass or Fail.
 
 ## Add some text with which to evaluate read aloud pauses 
 https://github.com/daisy/epub-accessibility-tests/issues/5
@@ -66,6 +88,14 @@ https://github.com/daisy/epub-accessibility-tests/issues/35
 Existing: not available (new test)
 
 Recommended:
+
+[REQUIRED]nav-005  
+Check if the table of Contents is accessible and its hierarchy is presented correctly by the reading system
+1. Access table of contents
+2. Check if the following structure of table of content is presented. It may be presented in tree view, list view or any other view, the main objective is to verify if all section names are accessible and the order and level of the sections is correct and accessible.
+
+[here we should copy the mark-up of table of contents from Nav doc]
+Indicate Pass or Fail.
 
 ## Swap the order of page navigation tests   
 https://github.com/daisy/epub-accessibility-tests/issues/36
