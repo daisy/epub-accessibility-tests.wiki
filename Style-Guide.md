@@ -5,7 +5,7 @@ Anyone creating new test content should start by copying an existing test book t
 # Markup
 ## Document format
 
-The EPUBs should be version 3.0 or 3.0.1. They should pass inspection by both epubcheck and Ace, except of course, if they have a flaw that is related to the test itself.
+The EPUBs should be version 3. They should pass inspection by both epubcheck and Ace, except of course, if they have a flaw that is related to the test itself.
 
 ## Tests
 
