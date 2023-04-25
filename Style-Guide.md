@@ -1,11 +1,11 @@
-This guide is aimed at documenting our existing conventions, both for markup and terminology, used in our test EPUBs in this repository.
+This guide to document authoring conventions for test books.
 
-Anyone creating new test content should start by copying an existing test book to save time.
+_Anyone creating new test content should start by copying an existing test book to save time._
 
 # Markup
 ## Document format
 
-The test books are EPUB3 format and should pass inspection by both epubcheck and Ace, except of course, if they have a flaw that is related to the test itself.
+The test books are EPUB3 files and should pass inspection by both EPUBCheck and Ace, except of course, if they have a flaw that is related to the test itself.
 
 ## Tests
 
