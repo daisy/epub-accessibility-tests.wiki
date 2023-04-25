@@ -5,7 +5,7 @@ Anyone creating new test content should start by copying an existing test book t
 # Markup
 ## Document format
 
-The EPUBs should be version 3. They should pass inspection by both epubcheck and Ace, except of course, if they have a flaw that is related to the test itself.
+The test books are EPUB3 format and should pass inspection by both epubcheck and Ace, except of course, if they have a flaw that is related to the test itself.
 
 ## Tests
 
@@ -30,10 +30,4 @@ Each test gets an entry in the table of contents. Include both its title and its
 
 # Terminology
 
-_Section under development_
-
-Reading App
-
-Assistive Technology or AT
-
-Match the terms in specifications where applicable. E.g. "fallback" instead of "fall back".
+Use language consistent with that of the existing fundamental test books. 
